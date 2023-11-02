@@ -1,5 +1,5 @@
-Capstone. 
-> Project Concept 
+Capstone Project Outline. 
+> [Project Concept](https://github.com/bjbestnic/dgl409-template-test/wiki/Project-Concept) 
 
 > Milestone 1  
 
