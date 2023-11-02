@@ -1,1 +1,1 @@
-This is where you should explain your "big idea"
+This is where you should explain your "big idea".  You can find out more about this in the [project overview file](instructions/DGL 409 Project Overview.docx) from the instructions folder.
